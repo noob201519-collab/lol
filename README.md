@@ -22,12 +22,27 @@
 | 프레임 이동 | 영상을 한 프레임씩 앞뒤로 이동 |
 | 좌우 반전, 흑백 | 형태와 명암 확인 |
 
-## 다운로드 및 실행
+## 파일 구성
 
-1. 이 저장소의 **Releases**에서 `RefOverlay.exe`를 내려받습니다.
-2. 파일을 더블클릭하면 바로 실행됩니다. Python을 따로 설치할 필요가 없습니다.
+| 파일 | 설명 |
+| --- | --- |
+| `ref_overlay.py` | 프로그램 소스 코드 |
+| `build_exe.bat` | exe를 만들어 주는 스크립트 |
+| `README.md` | 설명서 |
 
-Windows 전용입니다. "Windows의 PC 보호" 창이 뜨면, 내려받은 곳이 이 저장소가 맞는지 확인한 뒤 **추가 정보 → 실행**을 누르세요.
+## 설치 및 실행 (Windows)
+
+1. [python.org](https://www.python.org/downloads/)에서 Python을 설치합니다. 설치할 때 **Add python.exe to PATH**를 체크하세요.
+2. 이 페이지의 **Code → Download ZIP**을 눌러 내려받고 압축을 풉니다.
+3. `build_exe.bat`을 더블클릭하고 빌드가 끝날 때까지 기다립니다.
+4. 새로 생긴 `dist` 폴더의 `RefOverlay.exe`를 실행합니다.
+
+exe 없이 바로 실행하려면 압축을 푼 폴더에서 명령창을 열고 입력합니다.
+
+```
+py -m pip install pillow opencv-python
+py ref_overlay.py
+```
 
 ## 사용 방법
 
